@@ -1,16 +1,16 @@
 # Python Calculator Project
 
-## 📌 Description
+## Description
 This is a simple calculator project developed using Python.
 It performs basic arithmetic operations.
 
-## 🚀 Features
+## Features
 - Addition
 - Subtraction
 - Multiplication
 - Division
 
-## ▶️ How to run
+## How to run
 1. Install Python
 2. Download calculator.py
 3. Run the file using:
